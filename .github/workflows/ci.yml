@@ -1,0 +1,44 @@
+name: CI — HTML validatsiyasi
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: HTML va JavaScript tekshiruvi
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Kodni olish
+        uses: actions/checkout@v4
+
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: HTML tuzilishi va talablarni tekshirish
+        run: python3 scripts/validate.py
+
+      - name: JavaScript sintaksisini tekshirish
+        run: node --check app.inline.js
+
+      - name: Build artefaktini saqlash
+        uses: actions/upload-artifact@v4
+        with:
+          name: gulzor-build
+          path: |
+            index.html
+            app.inline.js
+          retention-days: 14

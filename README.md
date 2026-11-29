@@ -110,7 +110,7 @@ gullar-dokoni/
 ├── docs/
 │   ├── img/                # Skrinshotlar
 │   ├── Gulzor_TZ.docx      # Texnik topshiriq
-│   └── labs/               # 7 ta laboratoriya ishi
+│   └── labs/               # 7 ta laboratoriya hisoboti
 ├── scripts/
 │   └── validate.py         # CI uchun HTML tekshiruvi
 └── .github/
@@ -120,8 +120,18 @@ gullar-dokoni/
 
 ## Hujjatlar
 
-- [Texnik topshiriq](docs/Gulzor_TZ.docx)
-- Laboratoriya ishlari: `docs/labs/`
+| Hujjat | Fayl |
+|---|---|
+| Texnik topshiriq | [Gulzor_TZ.docx](docs/Gulzor_TZ.docx) |
+| L1 — Loyiha xartiyasi va GitHub | [Lab1_Loyiha_xartiyasi_va_GitHub.docx](docs/labs/Lab1_Loyiha_xartiyasi_va_GitHub.docx) |
+| L2 — User story va Planning Poker | [Lab2_User_Story_va_Planning_Poker.docx](docs/labs/Lab2_User_Story_va_Planning_Poker.docx) |
+| L3 — Jira sprint va Pull Request | [Lab3_Jira_Sprint_va_Pull_Request.docx](docs/labs/Lab3_Jira_Sprint_va_Pull_Request.docx) |
+| L4 — Gantt va risk registri | [Lab4_Gantt_va_Risk_Registri.docx](docs/labs/Lab4_Gantt_va_Risk_Registri.docx) |
+| L5 — Code Review va CI | [Lab5_Code_Review_va_CI.docx](docs/labs/Lab5_Code_Review_va_CI.docx) |
+| L6 — Retrospektiv va burndown | [Lab6_Retrospektiv_va_Burndown.docx](docs/labs/Lab6_Retrospektiv_va_Burndown.docx) |
+| L7 — COCOMO, MLOps va himoya | [Lab7_COCOMO_va_MLOps.docx](docs/labs/Lab7_COCOMO_va_MLOps.docx) |
+
+Har bir laboratoriya hisoboti 12–15 bet, Times New Roman 14, 1,5 oraliq, chapdan 2 sm va o‘ngdan 3 sm chekinish bilan tayyorlangan. Kod qismlari Courier New shriftida, skrinshotlar va diagrammalar bilan birga berilgan. Har bir hisobot oxirida GitHub repozitoriyasi va demo havolalari keltirilgan.
 
 ## Muallif
 

@@ -1599,6 +1599,7 @@ function filteredProducts() {
     case 'price-desc': list.sort((a, b) => b.price - a.price); break;
     case 'rating': list.sort((a, b) => b.rating - a.rating); break;
     case 'new': list.sort((a, b) => b.reviews - a.reviews); break;
+    case 'fresh': list.sort((a, b) => b.id.localeCompare(a.id, undefined, { numeric: true })); break;
     default: list.sort((a, b) => (b.rating * b.reviews) - (a.rating * a.reviews));
   }
   return list;
@@ -1634,7 +1635,7 @@ function pageCatalog(params = {}) {
     '<div><div class="catalog-toolbar">' +
     '<div class="search-box">' + ic('search') + '<input id="catalog-search" type="search" placeholder="Buket yoki gul nomini qidiring..." data-filter="q" value="' + esc(f.q) + '"></div>' +
     '<div class="toolbar-right"><span class="result-count" id="result-count"><b>' + res.count + '</b> ta natija</span>' +
-    '<select data-filter="sort"><option value="popular" ' + (f.sort === 'popular' ? 'selected' : '') + '>Ommabop</option><option value="price-asc" ' + (f.sort === 'price-asc' ? 'selected' : '') + '>Narx: arzon → qimmat</option><option value="price-desc" ' + (f.sort === 'price-desc' ? 'selected' : '') + '>Narx: qimmat → arzon</option><option value="rating" ' + (f.sort === 'rating' ? 'selected' : '') + '>Reyting bo‘yicha</option><option value="new" ' + (f.sort === 'new' ? 'selected' : '') + '>Sharhlar soni</option></select></div>' +
+    '<select data-filter="sort"><option value="popular" ' + (f.sort === 'popular' ? 'selected' : '') + '>Ommabop</option><option value="price-asc" ' + (f.sort === 'price-asc' ? 'selected' : '') + '>Narx: arzon → qimmat</option><option value="price-desc" ' + (f.sort === 'price-desc' ? 'selected' : '') + '>Narx: qimmat → arzon</option><option value="rating" ' + (f.sort === 'rating' ? 'selected' : '') + '>Reyting bo‘yicha</option><option value="new" ' + (f.sort === 'new' ? 'selected' : '') + '>Sharhlar soni</option><option value="fresh" ' + (f.sort === 'fresh' ? 'selected' : '') + '>Yangi kolleksiya</option></select></div>' +
     '</div><div class="catalog-grid" id="catalog-grid">' + res.grid + '</div></div>' +
     '</div></div></section>'
   );

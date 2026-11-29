@@ -3,6 +3,7 @@
 **Gulzor** — Urganch shahridagi gullar studiyasi uchun yaratilgan bir faylli (single-file) onlayn do‘kon. Loyiha HTML, CSS va sof JavaScript asosida ishlab chiqilgan bo‘lib, tashqi ma’lumotlar bazasisiz — brauzerning `localStorage` xotirasida ishlaydi.
 
 [![Demo](https://img.shields.io/badge/Demo-GitHub%20Pages-1D3A2E?style=for-the-badge&logo=github)](https://nodira236.github.io/gullar-dokoni/)
+[![CI](https://github.com/Nodira236/gullar-dokoni/actions/workflows/ci.yml/badge.svg)](https://github.com/Nodira236/gullar-dokoni/actions/workflows/ci.yml)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/uz/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/uz/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/uz/docs/Web/JavaScript)
